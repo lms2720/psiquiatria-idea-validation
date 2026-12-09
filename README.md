@@ -146,11 +146,11 @@ Alguns comentadores elogiam o cuidado coordenado: psiquiatra para medicação e 
 
 | Vídeo | Visualizações | Comentários coletados |
 |---|---:|---:|
-| [O que é esquizofrenia — Sintomas e diagnóstico | Psiquiatra Fernando Fernandes](https://www.youtube.com/watch?v=OoxAlVRsPbc) | 874.846 | 1.993 |
+| [O que é esquizofrenia — Sintomas e diagnóstico — Psiquiatra Fernando Fernandes](https://www.youtube.com/watch?v=OoxAlVRsPbc) | 874.846 | 1.993 |
 | [Melhor Forma de VENCER PENSAMENTOS NEGATIVOS e Acalmar a Mente](https://www.youtube.com/watch?v=UUjm6i6dfFA) | 548.626 | 747 |
 | [PSICÓLOGO, PSIQUIATRA E PSICANALISTA: QUAL É A DIFERENÇA?](https://www.youtube.com/watch?v=jI4g0ADNFzk) | 318.590 | 545 |
 | [Sente dor em todo o corpo e não passa nunca? Psiquiatra explica o que está acontecendo com você](https://www.youtube.com/watch?v=_nzUVgm1EBU) | 202.573 | 800 |
-| [COMO SAIR DA ANSIEDADE E MUDAR SUA MENTE | PSIQUIATRA FELIPE BATISTELA](https://www.youtube.com/watch?v=gE2WVIwlItQ) | 83.443 | 114 |
+| [COMO SAIR DA ANSIEDADE E MUDAR SUA MENTE — PSIQUIATRA FELIPE BATISTELA](https://www.youtube.com/watch?v=gE2WVIwlItQ) | 83.443 | 114 |
 
 ## O que há neste repositório
 
