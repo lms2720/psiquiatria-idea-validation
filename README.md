@@ -1,9 +1,3 @@
-# Psychiatry Idea Validation
-
-**Date:** 9 December 2026  
-**Scope:** New isolated research repo. This analysis does not modify or push to the `jaymepsi` project.  
-**Language:** English (source comments are in Portuguese).
-
 > **Disclaimer — not medical advice.** This is market and idea validation based on public YouTube comments. It is not a clinical study, a diagnosis, or evidence of treatment efficacy. Comments are self-reported and are not a representative sample. Any product or service in this space must comply with applicable clinical, data-protection, advertising, and professional rules.
 
 ## Method
