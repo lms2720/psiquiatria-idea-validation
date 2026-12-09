@@ -1,162 +1,162 @@
-> **Disclaimer — not medical advice.** This is market and idea validation based on public YouTube comments. It is not a clinical study, a diagnosis, or evidence of treatment efficacy. Comments are self-reported and are not a representative sample. Any product or service in this space must comply with applicable clinical, data-protection, advertising, and professional rules.
+> **Aviso — não é orientação médica.** Esta é uma validação de mercado e de ideias com base em comentários públicos do YouTube. Não é um estudo clínico, um diagnóstico ou evidência de eficácia de tratamento. Os comentários são autodeclarados e não formam uma amostra representativa. Qualquer produto ou serviço nesta área deve cumprir as regras aplicáveis de saúde, proteção de dados, publicidade e ética profissional.
 
-## Method
+## Metodologia
 
-- Searched for five relevant, high-view videos in Portuguese about psychiatry, psychosis, anxiety, and mental-health care.
-- Retrieved comments with `yt-dlp`: **4,199 comments** in total across the five videos.
-- Read the top-voted comments in depth (up to 40 per video) and checked recurring themes across the remaining comments.
-- Filtered generic praise, spam, and self-promotion. Focused on:
-  - recurring frustrations, struggles, and complaints;
-  - repeated “how do I…” questions;
-  - complaints about existing apps, tools, courses, or clinical approaches.
-- Quotes are reproduced without usernames. They are presented as viewer self-reports, not clinical evidence.
+- Busquei cinco vídeos relevantes e com muitas visualizações, em português, sobre psiquiatria, psicose, ansiedade e cuidado em saúde mental.
+- Coletei comentários com `yt-dlp`: **4.199 comentários** no total entre os cinco vídeos.
+- Li em profundidade os comentários mais votados (até 40 por vídeo) e verifiquei temas recorrentes nos comentários restantes.
+- Filtrei elogios genéricos, spam e autopromoção. O foco foi em:
+  - frustrações, dificuldades e reclamações recorrentes;
+  - perguntas repetidas do tipo “como faço…”;
+  - reclamações sobre apps, ferramentas, cursos ou abordagens clínicas existentes.
+- As citações são reproduzidas sem usernames. Apresentam-se como relatos pessoais de espectadores, não como evidência clínica.
 
-### Limitations
+### Limitações
 
-- The sample is biased toward people who watch and comment on YouTube, and toward videos that perform well.
-- Many comments are religious, praise, or off-topic; these were not treated as market demand.
-- The data is not a prevalence study and cannot establish how common a problem is.
-- The analysis does not replace clinical assessment or professional judgment.
+- A amostra é enviesada para quem assiste e comenta no YouTube, e para vídeos com bom desempenho.
+- Muitos comentários são religiosos, elogios ou fora do tema; não foram tratados como demanda de mercado.
+- Os dados não são um estudo de prevalência e não permitem dizer com que frequência um problema ocorre.
+- A análise não substitui avaliação clínica ou julgamento profissional.
 
-## What the comments show
+## O que os comentários mostram
 
-### 1. Caregiver exhaustion, with no practical crisis protocol
+### 1. Exaustão do cuidador, sem protocolo prático para crise
 
-Family members often act as de facto caregivers, but report little guidance and no relief. The pain is emotional, logistical, and physical.
+Familiares frequentemente atuam como cuidadores de fato, mas relatam pouca orientação e nenhum alívio. A dor é emocional, logística e física.
 
-- “Eles me sugam emocionalmente.” — *They emotionally drain me.*
-- “Até rodízio para dormir temos que fazer porque temos medo dele fazer alguma besteira porque as vozes mandam.” — *We even take turns sleeping because we’re afraid he might do something bad, because the voices tell him to.*
-- “Perdi todas as esperanças agora quero cuidar do pouco que sobrou de mim.” — *I’ve lost all hope; now I just want to take care of the little that’s left of me.*
-- “A família sofre demais!!” — *The family suffers so much!!*
+- “Eles me sugam emocionalmente.”
+- “Até rodízio para dormir temos que fazer porque temos medo dele fazer alguma besteira porque as vozes mandam.”
+- “Perdi todas as esperanças agora quero cuidar do pouco que sobrou de mim.”
+- “A família sofre demais!!”
 
-Several comments come from mothers, siblings, and spouses. They describe giving medication, managing risk, handling delusions, and living with uncertainty. The gap is not just emotional support: families need concrete scripts, a crisis plan, boundaries, and respite.
+Vários comentários são de mães, irmãos e cônjuges. Eles descrevem administrar medicação, lidar com risco, tratar delírios e viver com incerteza. A lacuna não é apenas apoio emocional: a família precisa de scripts concretos, um plano de crise, limites e pausas.
 
-### 2. Late, wrong, or minimized diagnosis
+### 2. Diagnóstico tardio, errado ou minimizado
 
-Patients and families frequently describe symptoms that were not recognized, were treated as something else, or were dismissed.
+Pacientes e familiares frequentemente descrevem sintomas que não foram reconhecidos, foram tratados como outra coisa ou foram descartados.
 
-- “Só descobri na idade adulta (45 anos).” — *I only discovered it in adulthood (age 45).*
-- “Diagnóstico tardio e errado agravou a situação.” — *Late and wrong diagnosis made the situation worse.*
-- “Médicos não escutam a gente, passam antidepressivos e pronto.” — *Doctors don’t listen; they give antidepressants and that’s it.*
+- “Só descobri na idade adulta (45 anos).”
+- “Diagnóstico tardio e errado agravou a situação.”
+- “Médicos não escutam a gente, passam antidepressivos e pronto.”
 
-Other comments describe a son whose symptoms began around 16, were treated as anxiety, and were later recognized as psychosis; a brother who was isolated for years; and family members who felt they were the only ones noticing. The family is often the first to detect something, but lacks a way to turn that observation into a proper referral and follow-up.
+Outros comentários descrevem um filho cujos sintomas começaram por volta dos 16, foram tratados como ansiedade e depois reconhecidos como psicose; um irmão isolado por anos; e familiares que se sentiram os únicos a perceber. A família costuma ser a primeira a detectar algo, mas não tem como transformar essa observação em um encaminhamento e um acompanhamento adequados.
 
-### 3. Somatic anxiety and fear of a serious medical event
+### 3. Ansiedade somática e medo de um evento médico grave
 
-Anxiety frequently shows up as body pain, panic, and fear of a heart attack or stroke. People describe normal tests, emergency visits, and repeated hospitalizations.
+A ansiedade frequentemente aparece como dor no corpo, pânico e medo de enfarte ou AVC. As pessoas relatam exames normais, visitas à emergência e internações repetidas.
 
-- “Achei que era um AVC.” — *I thought it was a stroke.*
-- “Fui várias vezes no hospital pensando que tava infartando.” — *I went to the hospital several times thinking I was having a heart attack.*
-- “Tô cansada de ir ao médico e ele dizer que é ansiedade.” — *I’m tired of going to the doctor and being told it’s anxiety.*
+- “Achei que era um AVC.”
+- “Fui várias vezes no hospital pensando que tava infartando.”
+- “Tô cansada de ir ao médico e ele dizer que é ansiedade.”
 
-Reported symptoms include pain in the neck, shoulders, chest, and stomach; dizziness; tremors; tingling; shortness of breath; insomnia; reflux; and gastritis. The body symptoms are real. What is missing is a practical plan for the crisis, clear red-flag guidance, and continuity with a clinician — otherwise the cycle repeats through emergency care.
+Sintomas relatados incluem dor em pescoço, ombros, peito e estômago; tonturas; tremores; formigamento; falta de ar; insônia; refluxo; e gastrite. Os sintomas físicos são reais. O que falta é um plano prático para a crise, orientação clara de sinais de alarme e continuidade com um profissional — caso contrário, o ciclo se repete no atendimento de emergência.
 
-### 4. Intrusive thoughts, rumination, and conflicting medication narratives
+### 4. Pensamentos intrusivos, ruminação e narrativas conflitantes sobre medicação
 
-Some viewers find grounding or behavioral tasks useful; others say the thoughts return and multiply. Several describe medication side effects, emotional blunting, and the difficulty of stopping or changing treatment.
+Alguns espectadores encontram tarefas de ancoragem ou comportamentais úteis; outros dizem que os pensamentos voltam e se multiplicam. Vários descrevem efeitos colaterais de medicação, embotamento emocional e dificuldade para parar ou mudar o tratamento.
 
-- “Depois da tarefa eles voltam, se multiplicam.” — *After the exercise, they come back; they multiply.*
-- “As medicações detonam nosso cérebro, vivemos dopados sem motivação.” — *The medications detonate our brain; we’re wired with no motivation.*
-- “A pior coisa que eu fiz foi parar com os remédios por conta própria.” — *The worst thing I did was stop the medication on my own.*
+- “Depois da tarefa eles voltam, se multiplicam.”
+- “As medicações detonam nosso cérebro, vivemos dopados sem motivação.”
+- “A pior coisa que eu fiz foi parar com os remédios por conta própria.”
 
-There is also a tension between “positive thinking” content and the reality of persistent intrusive thoughts. Some viewers say a thought can become a “monster” that prevents sleep. Others emphasize that anxiety is managed, not simply “cured.” A useful product needs personalized tools, honest expectations about medication, and a way to report side effects or changes to a clinician — without replacing the clinician.
+Há também uma tensão entre conteúdos de “pensamento positivo” e a realidade de pensamentos intrusivos persistentes. Alguns dizem que um pensamento pode se tornar um “monstro” que impede o sono. Outros enfatizam que a ansiedade é maneirada, simplesmente “curada”. Um produto útil precisa de ferramentas personalizadas, expectativas honestas sobre medicação e um jeito de reportar efeitos colaterais ou mudanças ao profissional — sem substituí-lo.
 
-### 5. Access, quality, and coordination between professionals
+### 5. Acesso, qualidade e coordenação entre profissionais
 
-Patients often know they need help but struggle to find the right professional, afford it, or coordinate psychiatry and psychology.
+Pacientes muitas vezes sabem que precisam de ajuda, mas têm dificuldade de encontrar o profissional certo, pagar por ele ou coordenar psiquiatria e psicologia.
 
-- “O maior problema não é escolher o especialista, é achar um profissional que te entende.” — *The biggest problem isn’t choosing the specialist; it’s finding a professional who understands you.*
-- “Profissionalismo de ambos estão em falta.” — *Both are lacking professionalism.*
-- “Psiquiatra disse que era perda de tempo” when referring the person to a psychologist.
+- “O maior problema não é escolher o especialista, é achar um profissional que te entende.”
+- “Profissionalismo de ambos estão em falta.”
+- “Psiquiatra disse que era perda de tempo” quando encaminhava a pessoa para um psicólogo.
 
-Some commenters praise coordinated care: a psychiatrist for medication and a psychologist for therapy, with both professionals aligned. Others describe psychiatry as overly biomedical, or worry about financial incentives. The gap is not only “which specialist?” It is how to get coherent, accessible, trustworthy care across providers.
+Alguns comentadores elogiam o cuidado coordenado: psiquiatra para medicação e psicólogo para terapia, com ambos alinhados. Outros descrevem a psiquiatria como excessivamente biomédica ou preocupam-se com incentivos financeiros. A lacuna não é apenas “qual especialista?”. É como obter cuidado coerente, acessível e confiável entre os profissionais.
 
-## Market gaps
+## Lacunas de mercado
 
-- **Family/caregiver support:** apps and clinics tend to focus on the patient; there is no standard product for the family member who provides daily care.
-- **Post-crisis continuity:** discharge from inpatient care or an emergency visit often lacks a structured 14–30 day plan, early-warning system, and caregiver invitation.
-- **Somatic anxiety:** generic meditation apps do not address the fear of a heart attack, avoidance, triggers, or the physical panic loop.
-- **Care coordination:** there is no simple, LGPD-aware way for a psychiatrist and psychologist to share a care plan, adherence notes, and complications without exposing more data than necessary.
-- **Clinic content:** there is demand for short, animated educational content for clinics, but that is a feature, not a standalone product.
+- **Apoio à família/cuidador:** apps e clínicas tendem a focar no paciente; não há produto padrão para o familiar que faz o cuidado diário.
+- **Continuidade pós-crise:** a alta de internação ou uma visita ao pronto-socorro muitas vezes não têm um plano estruturado de 14–30 dias, um sistema de alerta precoce ou a convite do cuidador.
+- **Ansiedade somática:** apps genéricos de meditação não abordam o medo de enfarte, a evitação, os gatilhos ou o loop físico de pânico.
+- **Coordenação do cuidado:** não há uma forma simples, consciente da LGPD, para um psiquiatra e um psicólogo compartilharem um plano de cuidado, anotações de adesão e complicações sem expor mais dados do que o necessário.
+- **Conteúdo para clínicas:** há demanda por conteúdo educativo curto e animado para clínicas, mas isso é uma funcionalidade, não um produto isolado.
 
-## Three ideas to validate
+## Três ideias para validar
 
-### Idea 1 — Family in Context
+### Ideia 1 — Família em Contexto
 
-**Who:** parents, siblings, and spouses of people with schizophrenia, bipolar disorder, or psychosis.  
-**Pain:** caregiver exhaustion, fear during crises, uncertainty about how to act, and no respite.
+**Quem:** pais, irmãos e cônjuges de pessoas com esquizofrenia, transtorno bipolar ou psicose.  
+**Dor:** exaustão do cuidador, medo durante crises, incerteza sobre como agir e ausência de pausas.
 
-**What it is:** a guided 4–8 week program with crisis scripts, communication guidance, medication-adherence support, boundaries, respite/rotation planning, risk signposting, a monthly group with a clinician, and a burnout scale.
+**O que é:** um programa guiado de 4–8 semanas com scripts de crise, orientação de comunicação, apoio à adesão à medicação, limites, planejamento de pausas/rodízio, sinalização de risco, grupo mensal com um clínico e uma escala de burnout.
 
-**MVP:** WhatsApp plus a lightweight web app; three tracks (crisis, routine, relationships); no diagnosis; clinician-reviewed content.
+**MVP (versão mínima viável):** WhatsApp mais um app web leve; três trilhas (crise, rotina, relações); sem diagnóstico; conteúdo revisado por profissional.
 
-**Revenue:** R$24–39 per family per month; B2B licensing to clinics per clinician.
+**Receita:** R$24–39 por família por mês; licenciamento B2B para clínicas por profissional.
 
-**Validation:** 20 family caregivers; Zarit burnout scale before/after; 30 pre-orders; measure completion and crisis events.
+**Validação:** 20 cuidadores familiares; escala de burnout de Zarit antes/depois; 30 pré-vendas; medir conclusão e eventos de crise.
 
-**Effort:** low to medium; 4–6 weeks; 1–2 people.  
-**Why first:** this is the strongest and most resonant pain, and it does not require prescribing.
+**Esforço:** baixo a médio; 4–6 semanas; 1–2 pessoas.  
+**Por que primeiro:** é a dor mais forte e mais atual, e não exige prescrição.
 
-### Idea 2 — Post-Crisis
+### Ideia 2 — Pós-Crise
 
-**Who:** patients discharged from psychiatric inpatient care or an emergency visit, plus their care team.
+**Quem:** pacientes alta de internação psiquiátrica ou de uma visita ao pronto-socorro, além da equipe de cuidado.
 
-**What it is:** a 14–30 day transition kit with relapse warning signs, medication adherence, sleep/substance tracking, appointment scheduling, secure messaging, a caregiver invitation, and alerts to the care team with clear rules.
+**O que é:** um kit de transição de 14–30 dias com sinais de alerta de recaída, adesão à medicação, acompanhamento de sono/uso de substâncias, agendamento de consultas, mensagem segura, convite ao cuidador e alertas para a equipe de cuidado com regras claras.
 
-**MVP:** a PWA plus a clinician dashboard integrated with the existing schedule; not an emergency-service replacement.
+**MVP:** uma PWA mais um painel clínico integrado à agenda existente; não substitui um serviço de emergência.
 
-**Revenue:** clinics, hospitals, or health plans (B2B2C), per patient per month.
+**Receita:** clínicas, hospitais ou planos de saúde (B2B2C), por paciente por mês.
 
-**Validation:** 8–10 clinics; a 50-patient pilot; measure adherence, follow-up visits, satisfaction, and care utilization. Readmission/ED data only if available and approved.
+**Validação:** 8–10 clínicas; um piloto com 50 pacientes; medir adesão, consultas de acompanhamento, satisfação e uso do cuidado. Dados de readmissão/pronto-socorro apenas se disponíveis e aprovados.
 
-**Effort:** medium to high; 8–12 weeks; clinical governance and regulatory review.  
-**Why:** highest clinical and economic value, but it depends on partnerships and compliance.
+**Esforço:** médio a alto; 8–12 semanas; governança clínica e revisão regulatória.  
+**Por que:** maior valor clínico e econômico, mas depende de parcerias e conformidade.
 
-### Idea 3 — Body & Anxiety
+### Ideia 3 — Corpo e Ansiedade
 
-**Who:** people with generalized anxiety, panic, agoraphobia, or somatic symptoms.
+**Quem:** pessoas com ansiedade generalizada, pânico, agorafobia ou sintomas somáticos.
 
-**What it is:** a body/symptom map and trigger diary; a 10-minute in-the-moment crisis protocol (breathing, sensory grounding, cognitive defusion); a “call someone” button; a log for the therapist or psychiatrist; and red-flag psychoeducation.
+**O que é:** um mapa de corpo/sintomas e diário de gatilhos; um protocolo de crise de 10 minutos no momento (respiração, ancoragem sensorial, defusão cognitiva); botão “chamar alguém”; registro para terapeuta ou psiquiatra; e psicoeducação de sinais de alarme.
 
-**MVP:** a PWA with three crisis protocols; no diagnosis; no cure promises.
+**MVP:** uma PWA com três protocolos de crise; sem diagnóstico; sem promessas de cura.
 
-**Revenue:** R$19–29 per patient per month; white-label for clinics and therapists.
+**Receita:** R$19–29 por paciente por mês; marca branca para clínicas e terapeutas.
 
-**Validation:** 30 patients with panic or agoraphobia plus 5 therapists; measure crises per week, avoidance, tool use, and satisfaction.
+**Validação:** 30 pacientes com pânico ou agorafobia mais 5 terapeutas; medir crises por semana, evitação, uso da ferramenta e satisfação.
 
-**Effort:** low to medium; 4–6 weeks. The market is crowded, so the differentiation must be the clinical loop and the somatic focus, not another meditation app.  
-**Why:** the chronic-pain video shows this pattern repeatedly.
+**Esforço:** baixo a médio; 4–6 semanas. O mercado é saturado, então a diferenciação deve ser o loop clínico e o foco somático, não mais um app de meditação.  
+**Por que:** o vídeo de dor crônica mostra esse padrão repetidamente.
 
-## Validation plan (2–3 weeks)
+## Plano de validação (2–3 semanas)
 
-- 15–20 interviews: 8 caregivers, 6 patients, and 3 clinicians.
-- A landing page with a pre-sale or a concierge MVP (WhatsApp plus scripts/PDFs).
-- Metrics: booking rate, program completion, NPS, burnout/avoidance changes, and cost per patient.
-- Build software only after three signals: recurring pain, willingness to pay or refer, and repeated use.
+- 15–20 entrevistas: 8 cuidadores, 6 pacientes e 3 clínicos.
+- Uma página de destino com pré-venda ou um MVP concierge (WhatsApp mais scripts/PDFs).
+- Métricas: taxa de agendamento, conclusão do programa, NPS, mudanças de burnout/evitação e custo por paciente.
+- Construir software só após três sinais: dor recorrente, disposição de pagar ou indicar e uso repetido.
 
-## Risks and compliance
+## Riscos e conformidade
 
-- **Regulation:** mental health is a regulated area. Depending on the function, this may involve CFM/CFP rules, LGPD, and ANVISA review if the product functions as a medical device or clinical tool.
-- **Claims:** do not promise diagnosis, cure, or replacement of professional care. Use clear signposting and escalation paths.
-- **Privacy:** minimize data collection; avoid publishing raw comment dumps with usernames or author IDs.
-- **Language and stigma:** use person-first, non-stigmatizing language. Many comments are religious or faith-based; faith may help some users and alienate others, so the product should not force a spiritual framing.
-- **Data bias:** the comment sample is self-selected and not representative. Validate with direct research before building.
+- **Regulação:** saúde mental é uma área regulada. Dependendo da função, pode envolver regras do CFM/CFP, LGPD e análise da ANVISA se o produto funcionar como dispositivo médico ou ferramenta clínica.
+- **Afirmações:** não prometer diagnóstico, cura ou substituição do cuidado profissional. Usar sinalização clara e caminhos de escalonamento.
+- **Privacidade:** minimizar a coleta de dados; evitar publicar dumps brutos de comentários com usernames ou IDs de autores.
+- **Linguagem e estigma:** usar linguagem centrada na pessoa, sem estigma. Muitos comentários são religiosos ou baseados em fé; a fé pode ajudar alguns usuários e afastar outros, então o produto não deve impor uma enquadramento espiritual.
+- **Viés de dados:** a amostra de comentários é auto-selecionada e não representativa. Valide com pesquisa direta antes de construir.
 
-## Sources
+## Fontes
 
-| Video | Views | Comments retrieved |
+| Vídeo | Visualizações | Comentários coletados |
 |---|---:|---:|
-| [O que é esquizofrenia — Sintomas e diagnóstico | Psiquiatra Fernando Fernandes](https://www.youtube.com/watch?v=OoxAlVRsPbc) | 874,846 | 1,993 |
-| [Melhor Forma de VENCER PENSAMENTOS NEGATIVOS e Acalmar a Mente](https://www.youtube.com/watch?v=UUjm6i6dfFA) | 548,626 | 747 |
-| [PSICÓLOGO, PSIQUIATRA E PSICANALISTA: QUAL É A DIFERENÇA?](https://www.youtube.com/watch?v=jI4g0ADNFzk) | 318,590 | 545 |
-| [Sente dor em todo o corpo e não passa nunca? Psiquiatra explica o que está acontecendo com você](https://www.youtube.com/watch?v=_nzUVgm1EBU) | 202,573 | 800 |
-| [COMO SAIR DA ANSIEDADE E MUDAR SUA MENTE | PSIQUIATRA FELIPE BATISTELA](https://www.youtube.com/watch?v=gE2WVIwlItQ) | 83,443 | 114 |
+| [O que é esquizofrenia — Sintomas e diagnóstico | Psiquiatra Fernando Fernandes](https://www.youtube.com/watch?v=OoxAlVRsPbc) | 874.846 | 1.993 |
+| [Melhor Forma de VENCER PENSAMENTOS NEGATIVOS e Acalmar a Mente](https://www.youtube.com/watch?v=UUjm6i6dfFA) | 548.626 | 747 |
+| [PSICÓLOGO, PSIQUIATRA E PSICANALISTA: QUAL É A DIFERENÇA?](https://www.youtube.com/watch?v=jI4g0ADNFzk) | 318.590 | 545 |
+| [Sente dor em todo o corpo e não passa nunca? Psiquiatra explica o que está acontecendo com você](https://www.youtube.com/watch?v=_nzUVgm1EBU) | 202.573 | 800 |
+| [COMO SAIR DA ANSIEDADE E MUDAR SUA MENTE | PSIQUIATRA FELIPE BATISTELA](https://www.youtube.com/watch?v=gE2WVIwlItQ) | 83.443 | 114 |
 
-## What is in this repo
+## O que há neste repositório
 
-- `README.md` — this report, including method, findings, ideas, validation plan, sources, and disclaimer.
-- No raw comment JSON, usernames, or author IDs are included.
+- `README.md` — este relatório, incluindo metodologia, achados, ideias, plano de validação, fontes e aviso.
+- Nenhum JSON bruto de comentários, usernames ou IDs de autores está incluído.
 
-## Next step
+## Publicado em
 
-Create a new public GitHub repository and push this report. The local repository is prepared; GitHub authentication is required before the push can complete.
+https://github.com/lms2720/psiquiatria-idea-validation
